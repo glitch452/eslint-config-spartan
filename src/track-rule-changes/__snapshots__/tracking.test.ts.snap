@@ -752,6 +752,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
   "@stylistic/keyword-spacing",
   "@stylistic/linebreak-style",
   "@stylistic/lines-around-comment",
+  "@stylistic/list-style",
   "@stylistic/max-len",
   "@stylistic/max-statements-per-line",
   "@stylistic/member-delimiter-style",
