@@ -128,6 +128,7 @@ exports[`prettier > should configure the expected rules 1`] = `
   "@stylistic/keyword-spacing": "off",
   "@stylistic/linebreak-style": "off",
   "@stylistic/lines-around-comment": "off",
+  "@stylistic/list-style": "off",
   "@stylistic/max-len": "off",
   "@stylistic/max-statements-per-line": "off",
   "@stylistic/member-delimiter-style": "off",
