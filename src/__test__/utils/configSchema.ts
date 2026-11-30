@@ -27,8 +27,10 @@ const stringSeveritySchema = z.enum(['off', 'warn', 'error']);
 
 const objectMetaPropertiesSchema = z.object({
   /** @deprecated Use `meta.name` instead. */
+  // eslint-disable-next-line @typescript-eslint/no-deprecated
   name: z.string().optional(),
   /** @deprecated Use `meta.version` instead. */
+  // eslint-disable-next-line @typescript-eslint/no-deprecated
   version: z.string().optional(),
   meta: z.object({ name: z.string().optional(), version: z.string().optional() }).optional(),
 });
