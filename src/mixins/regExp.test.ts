@@ -4,18 +4,14 @@ import { configSchema } from '../__test__/utils/configSchema.js';
 import { difference, intersection } from '../__test__/utils/sets.js';
 import { files } from '../utils/index.js';
 import { CONFIG_NAME_PREFIX, prefixes } from '../constants.js';
-import { getDeprecatedRules, getEnabledRules, getWarnRules, listRules } from '../__test__/utils/rules.js';
-import { Linter } from 'eslint';
+import { coreRules, getDeprecatedRules, getEnabledRules, getWarnRules, listRules } from '../__test__/utils/rules.js';
 
 describe(regExp.name, () => {
   const config = regExp();
 
-  const validRules = [
-    ...new Linter({ configType: 'eslintrc' }).getRules().keys(),
-    ...listRules(regExpPlugin.rules, prefixes.regExp),
-  ];
+  const validRules = [...coreRules.keys(), ...listRules(regExpPlugin.rules, prefixes.regExp)];
   const deprecatedRules = [
-    ...getDeprecatedRules(new Linter({ configType: 'eslintrc' }).getRules()),
+    ...getDeprecatedRules(coreRules),
     ...getDeprecatedRules(regExpPlugin.rules, prefixes.regExp),
   ];
 

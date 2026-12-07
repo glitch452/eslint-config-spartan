@@ -1,5 +1,4 @@
-import { Linter } from 'eslint';
-import { listRules } from '../__test__/utils/rules.js';
+import { coreRules, listRules } from '../__test__/utils/rules.js';
 import { prefixes } from '../constants.js';
 import * as mdxPlugin from 'eslint-plugin-mdx';
 import reactHooksPlugin from 'eslint-plugin-react-hooks';
@@ -34,7 +33,7 @@ import { Rule } from 'eslint';
 
 describe('Track changes in available plugin rules', () => {
   const testTable = [
-    { name: 'eslint', rules: listRules(new Linter({ configType: 'eslintrc' }).getRules(), undefined, true) },
+    { name: 'eslint', rules: listRules(coreRules, undefined, true) },
     { name: '@angular-eslint/eslint-plugin', rules: listRules(angularPlugin.rules as any, prefixes.angular, true) },
     {
       name: '@angular-eslint/eslint-plugin-template',
