@@ -33,6 +33,11 @@
     "url": "https://github.com/glitch452/eslint-config-spartan/issues"
   },
   "homepage": "https://github.com/glitch452/eslint-config-spartan#readme",
+  "overrides": {
+    "eslint-plugin-jsx-a11y": {
+      "eslint": "$eslint"
+    }
+  },
   "dependencies": {
     "@eslint/compat": "2.1.1",
     "@eslint/eslintrc": "3.3.7",

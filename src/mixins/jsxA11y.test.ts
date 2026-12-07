@@ -5,12 +5,15 @@ import { difference, intersection } from '../__test__/utils/sets.js';
 import { files } from '../utils/index.js';
 import { CONFIG_NAME_PREFIX, prefixes } from '../constants.js';
 import { getDeprecatedRules, getEnabledRules, getWarnRules, listRules } from '../__test__/utils/rules.js';
+import { Rule } from 'eslint';
+
+const rules = jsxA11yPlugin.rules as unknown as Record<string, Rule.RuleModule>;
 
 describe(jsxA11y.name, () => {
   const config = jsxA11y();
 
-  const validRules = listRules(jsxA11yPlugin.rules, prefixes.jsxA11y);
-  const deprecatedRules = getDeprecatedRules(jsxA11yPlugin.rules, prefixes.jsxA11y);
+  const validRules = listRules(rules, prefixes.jsxA11y);
+  const deprecatedRules = getDeprecatedRules(rules, prefixes.jsxA11y);
 
   it('should create a valid eslint config', () => {
     const actual = () => configSchema.parse(config);
