@@ -10,6 +10,7 @@ import { difference, intersection } from './__test__/utils/sets.js';
 import { files } from './utils/index.js';
 import { CONFIG_NAME_PREFIX, prefixes } from './constants.js';
 import {
+  coreRules,
   getDeprecatedRules,
   getEnabledRules,
   getTypeInfoRequiredRules,
@@ -17,7 +18,6 @@ import {
   listRules,
 } from './__test__/utils/rules.js';
 import { buildConfig } from './buildConfig.js';
-import { Linter } from 'eslint';
 
 describe(buildConfig.name, () => {
   const configs = buildConfig();
@@ -34,7 +34,7 @@ describe(buildConfig.name, () => {
   ] as const;
 
   const validRules = [
-    ...new Linter({ configType: 'eslintrc' }).getRules().keys(),
+    ...coreRules.keys(),
     ...listRules((typescriptEsLint.plugin as any).rules, prefixes.typescriptEsLint),
     ...listRules(stylisticPlugin.rules as any, prefixes.stylistic),
     ...listRules(importXPlugin.rules, prefixes.importX),
@@ -44,7 +44,7 @@ describe(buildConfig.name, () => {
     ...listRules(unicornPlugin.rules, prefixes.unicorn),
   ];
   const deprecatedRules = [
-    ...getDeprecatedRules(new Linter({ configType: 'eslintrc' }).getRules()),
+    ...getDeprecatedRules(coreRules),
     ...getDeprecatedRules((typescriptEsLint.plugin as any).rules, prefixes.typescriptEsLint),
     ...getDeprecatedRules(importXPlugin.rules, prefixes.importX),
     ...getDeprecatedRules(securityPlugin.rules, prefixes.security),

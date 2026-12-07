@@ -3,19 +3,18 @@ import chaiExpectPlugin from 'eslint-plugin-chai-expect';
 import typescriptEsLint from 'typescript-eslint';
 import securityPlugin from 'eslint-plugin-security';
 import unicornPlugin from 'eslint-plugin-unicorn';
-import { Linter } from 'eslint';
 import { chai } from './chai.js';
 import { configSchema } from '../__test__/utils/configSchema.js';
 import { difference, intersection } from '../__test__/utils/sets.js';
 import { files } from '../utils/index.js';
 import { CONFIG_NAME_PREFIX, prefixes } from '../constants.js';
-import { getDeprecatedRules, getEnabledRules, getWarnRules, listRules } from '../__test__/utils/rules.js';
+import { coreRules, getDeprecatedRules, getEnabledRules, getWarnRules, listRules } from '../__test__/utils/rules.js';
 
 describe(chai.name, () => {
   const config = chai();
 
   const validRules = [
-    ...new Linter({ configType: 'eslintrc' }).getRules().keys(),
+    ...coreRules.keys(),
     ...listRules(chaiFriendlyPlugin.rules, prefixes.chaiFriendly),
     ...listRules(chaiExpectPlugin.rules, prefixes.chaiExpect),
     ...listRules(securityPlugin.rules, prefixes.security),
@@ -23,7 +22,7 @@ describe(chai.name, () => {
     ...listRules((typescriptEsLint.plugin as any).rules, prefixes.typescriptEsLint),
   ];
   const deprecatedRules = [
-    ...getDeprecatedRules(new Linter({ configType: 'eslintrc' }).getRules()),
+    ...getDeprecatedRules(coreRules),
     ...getDeprecatedRules(chaiFriendlyPlugin.rules, prefixes.chaiFriendly),
     ...getDeprecatedRules(chaiExpectPlugin.rules, prefixes.chaiExpect),
     ...getDeprecatedRules(securityPlugin.rules, prefixes.security),

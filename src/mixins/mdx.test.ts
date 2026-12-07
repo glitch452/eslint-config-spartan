@@ -9,8 +9,7 @@ import { configSchema } from '../__test__/utils/configSchema.js';
 import { difference, intersection } from '../__test__/utils/sets.js';
 import { files } from '../utils/index.js';
 import { CONFIG_NAME_PREFIX, prefixes } from '../constants.js';
-import { getDeprecatedRules, getEnabledRules, getWarnRules, listRules } from '../__test__/utils/rules.js';
-import { Linter } from 'eslint';
+import { coreRules, getDeprecatedRules, getEnabledRules, getWarnRules, listRules } from '../__test__/utils/rules.js';
 
 describe(mdx.name, () => {
   const configs = mdx();
@@ -20,15 +19,14 @@ describe(mdx.name, () => {
   ] as const;
 
   const validRules = [
-    ...new Linter({ configType: 'eslintrc' }).getRules().keys(),
+    ...coreRules.keys(),
     ...listRules(mdxPlugin.rules, prefixes.mdx),
     ...listRules(unusedImportsPlugin.rules, prefixes.unusedImports),
-    ...listRules(reactPlugin.rules, prefixes.react),
     ...listRules(stylisticPlugin.rules, prefixes.stylistic),
     ...listRules((typescriptEsLint.plugin as any).rules, prefixes.typescriptEsLint),
   ];
   const deprecatedRules = [
-    ...getDeprecatedRules(new Linter({ configType: 'eslintrc' }).getRules()),
+    ...getDeprecatedRules(coreRules),
     ...getDeprecatedRules(mdxPlugin.rules, prefixes.mdx),
     ...getDeprecatedRules(unusedImportsPlugin.rules, prefixes.unusedImports),
     ...getDeprecatedRules(reactPlugin.rules, prefixes.react),

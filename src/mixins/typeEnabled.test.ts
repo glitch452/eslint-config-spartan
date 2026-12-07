@@ -5,23 +5,23 @@ import { difference, intersection } from '../__test__/utils/sets.js';
 import { files } from '../utils/index.js';
 import { CONFIG_NAME_PREFIX, prefixes } from '../constants.js';
 import {
+  coreRules,
   getDeprecatedRules,
   getEnabledRules,
   getTypeInfoRequiredRules,
   getWarnRules,
   listRules,
 } from '../__test__/utils/rules.js';
-import { Linter } from 'eslint';
 
 describe(typeEnabled.name, () => {
   const config = typeEnabled();
 
   const validRules = [
-    ...new Linter({ configType: 'eslintrc' }).getRules().keys(),
+    ...coreRules.keys(),
     ...listRules((typescriptEsLint.plugin as any).rules, prefixes.typescriptEsLint),
   ];
   const deprecatedRules = [
-    ...getDeprecatedRules(new Linter({ configType: 'eslintrc' }).getRules()),
+    ...getDeprecatedRules(coreRules),
     ...getDeprecatedRules((typescriptEsLint.plugin as any).rules, prefixes.typescriptEsLint),
   ];
   const typeInfoRequiredRules = getTypeInfoRequiredRules(

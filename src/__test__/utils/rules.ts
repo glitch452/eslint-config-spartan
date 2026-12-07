@@ -1,5 +1,13 @@
 import { Linter, Rule } from 'eslint';
+// eslint-disable-next-line import-x/no-deprecated -- ESLint v10 removed the eslintrc Linter, this is the only public list of core rules
+import { builtinRules } from 'eslint/use-at-your-own-risk';
 import { isOff, isWarn } from '../../utils/index.js';
+
+/**
+ * The ESLint core rules
+ */
+// eslint-disable-next-line import-x/no-deprecated, @typescript-eslint/no-deprecated -- See the import above
+export const coreRules: Map<string, Rule.RuleModule> = builtinRules;
 
 /**
  * Extract a list of rule names that are 'enabled' i.e. set to 'warn' or 'error'
