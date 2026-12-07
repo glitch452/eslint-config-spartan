@@ -30,6 +30,7 @@ import typescriptEsLint from 'typescript-eslint';
 import unicornPlugin from 'eslint-plugin-unicorn';
 import unusedImportsPlugin from 'eslint-plugin-unused-imports';
 import vitestPlugin from '@vitest/eslint-plugin';
+import { Rule } from 'eslint';
 
 describe('Track changes in available plugin rules', () => {
   const testTable = [
@@ -45,7 +46,10 @@ describe('Track changes in available plugin rules', () => {
     { name: 'eslint-plugin-i18n-json', rules: listRules(i18nJsonPlugin.rules, prefixes.i18nJson, true) },
     { name: 'eslint-plugin-import-x', rules: listRules(importXPlugin.rules, prefixes.importX, true) },
     { name: 'eslint-plugin-jsdoc', rules: listRules(jsDocPlugin.rules, prefixes.jsDoc, true) },
-    { name: 'eslint-plugin-jsx-a11y', rules: listRules(jsxA11yPlugin.rules, prefixes.jsxA11y, true) },
+    {
+      name: 'eslint-plugin-jsx-a11y',
+      rules: listRules(jsxA11yPlugin.rules as unknown as Record<string, Rule.RuleModule>, prefixes.jsxA11y, true),
+    },
     { name: 'eslint-plugin-mdx', rules: listRules(mdxPlugin.rules, prefixes.mdx, true) },
     { name: 'eslint-plugin-mocha', rules: listRules(mochaPlugin.rules, prefixes.mocha, true) },
     { name: '@next/eslint-plugin-next', rules: listRules(nextPlugin.rules, prefixes.next, true) },
