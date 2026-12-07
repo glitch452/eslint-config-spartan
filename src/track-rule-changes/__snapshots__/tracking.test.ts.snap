@@ -1080,6 +1080,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
   "import-x/no-rename-default",
   "import-x/no-restricted-paths",
   "import-x/no-self-import",
+  "import-x/no-self-package-import",
   "import-x/no-unassigned-import",
   "import-x/no-unresolved",
   "import-x/no-unused-modules",
