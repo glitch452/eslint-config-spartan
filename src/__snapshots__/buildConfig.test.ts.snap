@@ -2,10 +2,6 @@
 
 exports[`buildConfig > 'base' > should configure the expected rules 1`] = `
 {
-  "@stylistic/array-bracket-spacing": [
-    "error",
-    "never",
-  ],
   "@stylistic/arrow-parens": [
     "error",
     "always",
@@ -50,10 +46,7 @@ exports[`buildConfig > 'base' > should configure the expected rules 1`] = `
       "enforceForClassMembers": true,
     },
   ],
-  "@stylistic/dot-location": [
-    "error",
-    "property",
-  ],
+  "@stylistic/dot-location": "error",
   "@stylistic/eol-last": "error",
   "@stylistic/generator-star-spacing": [
     "error",
@@ -183,6 +176,7 @@ exports[`buildConfig > 'base' > should configure the expected rules 1`] = `
       "exceptAfterSingleLine": true,
     },
   ],
+  "@stylistic/list-style": "error",
   "@stylistic/max-statements-per-line": [
     "error",
     {
@@ -239,10 +233,6 @@ exports[`buildConfig > 'base' > should configure the expected rules 1`] = `
   "@stylistic/no-tabs": "error",
   "@stylistic/no-trailing-spaces": "error",
   "@stylistic/no-whitespace-before-property": "error",
-  "@stylistic/object-curly-spacing": [
-    "error",
-    "always",
-  ],
   "@stylistic/operator-linebreak": [
     "error",
     "before",
