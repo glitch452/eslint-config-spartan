@@ -15,6 +15,7 @@ exports[`storybook > 1 > should configure the expected rules 1`] = `
   "storybook/no-renderer-packages": "error",
   "storybook/no-stories-of": "error",
   "storybook/prefer-pascal-case": "error",
+  "storybook/static-csf-properties": "error",
   "storybook/story-exports": "error",
   "storybook/use-storybook-expect": "error",
   "storybook/use-storybook-testing-library": "error",
