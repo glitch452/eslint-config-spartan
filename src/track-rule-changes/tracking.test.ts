@@ -29,15 +29,14 @@ import typescriptEsLint from 'typescript-eslint';
 import unicornPlugin from 'eslint-plugin-unicorn';
 import unusedImportsPlugin from 'eslint-plugin-unused-imports';
 import vitestPlugin from '@vitest/eslint-plugin';
-import { Rule } from 'eslint';
 
 describe('Track changes in available plugin rules', () => {
   const testTable = [
     { name: 'eslint', rules: listRules(coreRules, undefined, true) },
-    { name: '@angular-eslint/eslint-plugin', rules: listRules(angularPlugin.rules as any, prefixes.angular, true) },
+    { name: '@angular-eslint/eslint-plugin', rules: listRules(angularPlugin.rules, prefixes.angular, true) },
     {
       name: '@angular-eslint/eslint-plugin-template',
-      rules: listRules(angularTemplatePlugin.rules as any, prefixes.angularTemplate, true),
+      rules: listRules(angularTemplatePlugin.rules, prefixes.angularTemplate, true),
     },
     { name: 'eslint-plugin-chai-friendly', rules: listRules(chaiFriendlyPlugin.rules, prefixes.chaiFriendly, true) },
     { name: 'eslint-plugin-cypress', rules: listRules(cypressPlugin.rules, prefixes.cypress, true) },
@@ -47,7 +46,7 @@ describe('Track changes in available plugin rules', () => {
     { name: 'eslint-plugin-jsdoc', rules: listRules(jsDocPlugin.rules, prefixes.jsDoc, true) },
     {
       name: 'eslint-plugin-jsx-a11y',
-      rules: listRules(jsxA11yPlugin.rules as unknown as Record<string, Rule.RuleModule>, prefixes.jsxA11y, true),
+      rules: listRules(jsxA11yPlugin.rules, prefixes.jsxA11y, true),
     },
     { name: 'eslint-plugin-mdx', rules: listRules(mdxPlugin.rules, prefixes.mdx, true) },
     { name: 'eslint-plugin-mocha', rules: listRules(mochaPlugin.rules, prefixes.mocha, true) },
@@ -61,13 +60,13 @@ describe('Track changes in available plugin rules', () => {
     { name: 'eslint-plugin-security', rules: listRules(securityPlugin.rules, prefixes.security, true) },
     {
       name: 'eslint-plugin-storybook',
-      rules: listRules(storybookPlugin.rules as any, prefixes.storybook, true),
+      rules: listRules(storybookPlugin.rules, prefixes.storybook, true),
     },
     { name: '@stylistic/eslint-plugin', rules: listRules(stylisticPlugin.rules, prefixes.stylistic, true) },
     { name: 'eslint-plugin-tailwindcss', rules: listRules(tailwindCssPlugin.rules, prefixes.tailwindCss, true) },
     {
       name: '@tanstack/eslint-plugin-query',
-      rules: listRules(tanStackQueryPlugin.rules as any, prefixes.tanStackQuery, true),
+      rules: listRules(tanStackQueryPlugin.rules, prefixes.tanStackQuery, true),
     },
     {
       name: 'eslint-plugin-testing-library',
@@ -83,7 +82,7 @@ describe('Track changes in available plugin rules', () => {
     },
     { name: 'eslint-plugin-unicorn', rules: listRules(unicornPlugin.rules, prefixes.unicorn, true) },
     { name: 'eslint-plugin-unused-imports', rules: listRules(unusedImportsPlugin.rules, prefixes.unusedImports, true) },
-    { name: '@vitest/eslint-plugin', rules: listRules(vitestPlugin.rules as any, prefixes.vitest, true) },
+    { name: '@vitest/eslint-plugin', rules: listRules(vitestPlugin.rules, prefixes.vitest, true) },
   ] as const;
 
   it.each(testTable)('should snapshot the list of rules for "$name"', ({ rules }) => {

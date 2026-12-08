@@ -24,8 +24,8 @@ describe(angular.name, () => {
   ] as const;
 
   const validRules = [
-    ...listRules(angularEsLint.tsPlugin.rules as any, prefixes.angular),
-    ...listRules(angularEsLint.templatePlugin.rules as any, prefixes.angularTemplate),
+    ...listRules(angularEsLint.tsPlugin.rules, prefixes.angular),
+    ...listRules(angularEsLint.templatePlugin.rules, prefixes.angularTemplate),
   ];
   const deprecatedRules = [
     ...getDeprecatedRules(angularEsLint.tsPlugin.rules, prefixes.angular),

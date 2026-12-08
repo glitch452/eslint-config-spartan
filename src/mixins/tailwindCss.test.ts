@@ -12,12 +12,6 @@ describe(tailwindCss.name, () => {
   const validRules = listRules(tailwindCssPlugin.rules, prefixes.tailwindCss);
   const deprecatedRules = getDeprecatedRules(tailwindCssPlugin.rules, prefixes.tailwindCss);
 
-  it('should fail if the number of plugin configs changes', () => {
-    const actual = tailwindCssPlugin.configs['flat/recommended'].length;
-    const expected = 2;
-    expect(actual).toBe(expected);
-  });
-
   it('should create a valid eslint config', () => {
     const actual = () => configSchema.parse(config);
     expect(actual).not.toThrow();

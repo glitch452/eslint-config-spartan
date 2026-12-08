@@ -9,8 +9,8 @@ import { getDeprecatedRules, getEnabledRules, getWarnRules, listRules } from '..
 describe(tanStackQuery.name, () => {
   const config = tanStackQuery();
 
-  const validRules = listRules(tanStackQueryPlugin.rules as any, prefixes.tanStackQuery);
-  const deprecatedRules = getDeprecatedRules(tanStackQueryPlugin.rules as any, prefixes.tanStackQuery);
+  const validRules = listRules(tanStackQueryPlugin.rules, prefixes.tanStackQuery);
+  const deprecatedRules = getDeprecatedRules(tanStackQueryPlugin.rules, prefixes.tanStackQuery);
 
   it('should create a valid eslint config', () => {
     const actual = () => configSchema.parse(config);

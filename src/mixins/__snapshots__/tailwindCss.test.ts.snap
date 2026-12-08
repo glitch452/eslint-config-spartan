@@ -3,11 +3,12 @@
 exports[`tailwindCss > should configure the expected rules 1`] = `
 {
   "tailwindcss/classnames-order": "error",
+  "tailwindcss/enforces-canonical-classname": "error",
   "tailwindcss/enforces-negative-arbitrary-values": "error",
   "tailwindcss/enforces-shorthand": "error",
-  "tailwindcss/migration-from-tailwind-2": "off",
+  "tailwindcss/important-modifier-suffix": "error",
   "tailwindcss/no-arbitrary-value": "off",
-  "tailwindcss/no-contradicting-classname": "off",
+  "tailwindcss/no-contradicting-classname": "error",
   "tailwindcss/no-custom-classname": "error",
   "tailwindcss/no-unnecessary-arbitrary-value": "error",
 }
