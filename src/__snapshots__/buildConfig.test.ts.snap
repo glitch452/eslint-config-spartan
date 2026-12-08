@@ -1,6 +1,6 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`buildConfig > 'base' > should configure the expected rules 1`] = `
+exports[`buildConfig > base > should configure the expected rules 1`] = `
 {
   "@stylistic/arrow-parens": [
     "error",
@@ -529,7 +529,7 @@ exports[`buildConfig > 'base' > should configure the expected rules 1`] = `
 }
 `;
 
-exports[`buildConfig > 'base/commonJs' > should configure the expected rules 1`] = `
+exports[`buildConfig > base/commonJs > should configure the expected rules 1`] = `
 {
   "@typescript-eslint/no-require-imports": "off",
   "@typescript-eslint/no-var-requires": "off",
@@ -537,7 +537,7 @@ exports[`buildConfig > 'base/commonJs' > should configure the expected rules 1`]
 }
 `;
 
-exports[`buildConfig > 'base/eslint/recommended' > should configure the expected rules 1`] = `
+exports[`buildConfig > base/eslint/recommended > should configure the expected rules 1`] = `
 {
   "constructor-super": "error",
   "for-direction": "error",
@@ -606,9 +606,9 @@ exports[`buildConfig > 'base/eslint/recommended' > should configure the expected
 }
 `;
 
-exports[`buildConfig > 'base/typescript-eslint/base' > should configure the expected rules 1`] = `undefined`;
+exports[`buildConfig > base/typescript-eslint/base > should configure the expected rules 1`] = `undefined`;
 
-exports[`buildConfig > 'base/typescript-eslint/eslint-recomme…' > should configure the expected rules 1`] = `
+exports[`buildConfig > base/typescript-eslint/eslint-recommend… > should configure the expected rules 1`] = `
 {
   "constructor-super": "off",
   "getter-return": "off",
@@ -636,7 +636,7 @@ exports[`buildConfig > 'base/typescript-eslint/eslint-recomme…' > should confi
 }
 `;
 
-exports[`buildConfig > 'base/typescript-eslint/recommended' > should configure the expected rules 1`] = `
+exports[`buildConfig > base/typescript-eslint/recommended > should configure the expected rules 1`] = `
 {
   "@typescript-eslint/ban-ts-comment": "error",
   "@typescript-eslint/no-array-constructor": "error",

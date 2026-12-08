@@ -1,6 +1,6 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`angular > 'angular' > should configure the expected rules 1`] = `
+exports[`angular > angular > should configure the expected rules 1`] = `
 {
   "@angular-eslint/component-selector": [
     "error",
@@ -35,7 +35,7 @@ exports[`angular > 'angular' > should configure the expected rules 1`] = `
 }
 `;
 
-exports[`angular > 'angularTemplate' > should configure the expected rules 1`] = `
+exports[`angular > angularTemplate > should configure the expected rules 1`] = `
 {
   "@angular-eslint/template/banana-in-box": "error",
   "@angular-eslint/template/eqeqeq": "error",

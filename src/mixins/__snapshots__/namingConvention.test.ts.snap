@@ -1,6 +1,6 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`namingConvention > 'namingConvention' > should produce the expected default configuration 1`] = `
+exports[`namingConvention > namingConvention > should produce the expected default configuration 1`] = `
 {
   "@typescript-eslint/naming-convention": [
     "error",
@@ -200,7 +200,7 @@ exports[`namingConvention > 'namingConvention' > should produce the expected def
 }
 `;
 
-exports[`namingConvention > 'namingConventionTestFiles' > should produce the expected default configuration 1`] = `
+exports[`namingConvention > namingConventionTestFiles > should produce the expected default configuration 1`] = `
 {
   "@typescript-eslint/naming-convention": [
     "error",

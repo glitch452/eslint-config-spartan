@@ -1,6 +1,6 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`mdx > 'base' > should configure the expected rules 1`] = `
+exports[`mdx > base > should configure the expected rules 1`] = `
 {
   "mdx/remark": "error",
   "no-unused-expressions": "error",
@@ -8,7 +8,7 @@ exports[`mdx > 'base' > should configure the expected rules 1`] = `
 }
 `;
 
-exports[`mdx > 'code-blocks' > should configure the expected rules 1`] = `
+exports[`mdx > code-blocks > should configure the expected rules 1`] = `
 {
   "@stylistic/eol-last": "off",
   "@stylistic/padded-blocks": "off",
