@@ -17,8 +17,19 @@ const stylisticVersionOfRules = originalRules
       ]),
   );
 
+/**
+ * JSX rules that do not affect formatting (Prettier does not rewrite these patterns), so they remain enabled
+ */
+const nonFormattingStylisticJsxRules = [
+  'jsx-curly-brace-presence',
+  'jsx-pascal-case',
+  'jsx-self-closing-comp',
+  'jsx-shorthand-boolean',
+  'jsx-shorthand-fragment',
+];
+
 const stylisticJsxRules = Object.keys(stylisticPlugin.rules)
-  .filter((name) => name.startsWith('jsx'))
+  .filter((name) => name.startsWith('jsx') && !nonFormattingStylisticJsxRules.includes(name))
   .map((name) => /** @type {const} */ ([`@stylistic/${name}`, 'off']));
 
 const additionalStylisticRules = [
@@ -39,6 +50,8 @@ const additionalRules = ['tailwindcss/classnames-order'].map((name) => /** @type
  * >
  * > This config essentially re-exports [eslint-config-prettier](https://www.npmjs.com/package/eslint-config-prettier) with
  * > some adjustments. It also disables rules for [@stylistic/eslint-plugin](https://www.npmjs.com/package/@stylistic/eslint-plugin).
+ * > The `@stylistic` JSX rules that Prettier does not handle (e.g. `jsx-self-closing-comp`, `jsx-shorthand-boolean`)
+ * > remain enabled.
  * @param {object} options
  * @param {Linter.Config['files']=} options.files Set the files for this config. By default, this applies to all files (i.e. the files property is not set).
  * @returns {Linter.Config}

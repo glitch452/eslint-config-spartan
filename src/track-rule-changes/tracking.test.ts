@@ -16,7 +16,7 @@ import nextPlugin from '@next/eslint-plugin-next';
 import playwrightPlugin from 'eslint-plugin-playwright';
 import prettierConfig from 'eslint-config-prettier';
 import promisePlugin from 'eslint-plugin-promise';
-import reactPlugin from 'eslint-plugin-react';
+import reactPlugin from '@eslint-react/eslint-plugin';
 import regExpPlugin from 'eslint-plugin-regexp';
 import securityPlugin from 'eslint-plugin-security';
 import storybookPlugin from 'eslint-plugin-storybook';
@@ -56,7 +56,7 @@ describe('Track changes in available plugin rules', () => {
     { name: 'eslint-config-prettier', rules: listRules(prettierConfig.rules, undefined, true) },
     { name: 'eslint-plugin-promise', rules: listRules(promisePlugin.rules, prefixes.promise, true) },
     { name: 'eslint-plugin-react-hooks', rules: listRules(reactHooksPlugin.rules, prefixes.reactHooks, true) },
-    { name: 'eslint-plugin-react', rules: listRules(reactPlugin.rules, prefixes.react, true) },
+    { name: '@eslint-react/eslint-plugin', rules: listRules(reactPlugin.rules, prefixes.react, true) },
     { name: 'eslint-plugin-regexp', rules: listRules(regExpPlugin.rules, prefixes.regExp, true) },
     { name: 'eslint-plugin-security', rules: listRules(securityPlugin.rules, prefixes.security, true) },
     {
