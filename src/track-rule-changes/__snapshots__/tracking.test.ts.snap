@@ -1158,6 +1158,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
   "cypress/no-debug",
   "cypress/no-force",
   "cypress/no-pause",
+  "cypress/no-unnecessary-assertions",
   "cypress/no-unnecessary-waiting",
   "cypress/no-xpath",
   "cypress/require-data-selectors",
