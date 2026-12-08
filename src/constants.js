@@ -18,7 +18,7 @@ export const prefixes = /** @type {const} */ ({
   next: '@next/next',
   playwright: 'playwright',
   promise: 'promise',
-  react: 'react',
+  react: '@eslint-react',
   reactHooks: 'react-hooks',
   regExp: 'regexp',
   security: 'security',

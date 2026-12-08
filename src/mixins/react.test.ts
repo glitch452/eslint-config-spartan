@@ -1,4 +1,4 @@
-import reactPlugin from 'eslint-plugin-react';
+import reactPlugin from '@eslint-react/eslint-plugin';
 import reactHooksPlugin from 'eslint-plugin-react-hooks';
 import { react } from './react.js';
 import { configSchema } from '../__test__/utils/configSchema.js';
@@ -31,13 +31,8 @@ describe(react.name, () => {
     expect(actual).toStrictEqual(expected);
   });
 
-  it('should configure the expected rules when "noJsxRuntime" is not set', () => {
+  it('should configure the expected rules', () => {
     expect(config.rules).toMatchSnapshot();
-  });
-
-  it('should configure the expected rules when "noJsxRuntime" is true', () => {
-    const actual = react({ noJsxRuntime: true });
-    expect(actual.rules).toMatchSnapshot();
   });
 
   it('should set the name value', () => {
@@ -62,8 +57,8 @@ describe(react.name, () => {
     expect(actual).toStrictEqual(expected);
   });
 
-  it('should set the react.version setting to "detect"', () => {
-    const actual = (config.settings as any)?.react?.version;
+  it('should set the react-x.version setting to "detect"', () => {
+    const actual = (config.settings as any)?.['react-x']?.version;
     const expected = 'detect';
     expect(actual).toStrictEqual(expected);
   });
@@ -77,6 +72,14 @@ describe(react.name, () => {
   it('should not configure rules that are deprecated', () => {
     const configuredAndEnabledRules = getEnabledRules(config.rules);
     const actual = intersection(configuredAndEnabledRules, deprecatedRules);
+    expect(actual).toStrictEqual([]);
+  });
+
+  it('should disable the rules that duplicate eslint-plugin-react-hooks rules', () => {
+    const duplicatedRules = Object.keys(
+      reactPlugin.configs['disable-conflict-eslint-plugin-react-hooks'].rules ?? {},
+    ).map((rule) => rule.replace(`${prefixes.reactHooks}/`, `${prefixes.react}/`));
+    const actual = duplicatedRules.filter((rule) => config.rules?.[rule] !== 'off');
     expect(actual).toStrictEqual([]);
   });
 

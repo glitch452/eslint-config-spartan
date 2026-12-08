@@ -45,6 +45,24 @@ describe(prettier.name, () => {
     expect(actual).toStrictEqual([]);
   });
 
+  it('should not disable the stylistic JSX rules that do not affect formatting', () => {
+    const rules = Object.keys(config.rules ?? {});
+    const nonFormattingRules = [
+      '@stylistic/jsx-curly-brace-presence',
+      '@stylistic/jsx-pascal-case',
+      '@stylistic/jsx-self-closing-comp',
+      '@stylistic/jsx-shorthand-boolean',
+      '@stylistic/jsx-shorthand-fragment',
+    ];
+    const actual = intersection(rules, nonFormattingRules);
+    expect(actual).toStrictEqual([]);
+  });
+
+  it('should disable the stylistic JSX formatting rules', () => {
+    const actual = config.rules?.['@stylistic/jsx-function-call-newline'];
+    expect(actual).toBe('off');
+  });
+
   it('should not enable any rules', () => {
     const enabledRules = getEnabledRules(config.rules);
     expect(enabledRules).toStrictEqual([]);

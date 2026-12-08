@@ -1,4 +1,3 @@
-import reactPlugin from 'eslint-plugin-react';
 import typescriptEsLint from 'typescript-eslint';
 import stylisticPlugin from '@stylistic/eslint-plugin';
 import unusedImportsPlugin from 'eslint-plugin-unused-imports';
@@ -29,7 +28,6 @@ describe(mdx.name, () => {
     ...getDeprecatedRules(coreRules),
     ...getDeprecatedRules(mdxPlugin.rules, prefixes.mdx),
     ...getDeprecatedRules(unusedImportsPlugin.rules, prefixes.unusedImports),
-    ...getDeprecatedRules(reactPlugin.rules, prefixes.react),
     ...getDeprecatedRules((typescriptEsLint.plugin as any).rules, prefixes.typescriptEsLint),
   ];
 

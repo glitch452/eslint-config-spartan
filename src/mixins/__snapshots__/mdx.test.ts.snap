@@ -4,7 +4,6 @@ exports[`mdx > 'base' > should configure the expected rules 1`] = `
 {
   "mdx/remark": "error",
   "no-unused-expressions": "error",
-  "react/react-in-jsx-scope": "off",
   "unused-imports/no-unused-imports": "off",
 }
 `;

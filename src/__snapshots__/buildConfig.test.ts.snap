@@ -132,7 +132,16 @@ exports[`buildConfig > 'base' > should configure the expected rules 1`] = `
       "allow": "single-child",
     },
   ],
+  "@stylistic/jsx-pascal-case": [
+    "error",
+    {
+      "allowNamespace": true,
+    },
+  ],
   "@stylistic/jsx-quotes": "error",
+  "@stylistic/jsx-self-closing-comp": "error",
+  "@stylistic/jsx-shorthand-boolean": "error",
+  "@stylistic/jsx-shorthand-fragment": "error",
   "@stylistic/jsx-tag-spacing": [
     "error",
     {

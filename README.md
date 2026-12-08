@@ -484,7 +484,8 @@ The `prettier` mixin creates an ESLint config for disabling rules which may inte
 >
 > This config essentially re-exports [eslint-config-prettier](https://www.npmjs.com/package/eslint-config-prettier) with
 > some adjustments. It also disables rules for
-> [@stylistic/eslint-plugin](https://www.npmjs.com/package/@stylistic/eslint-plugin).
+> [@stylistic/eslint-plugin](https://www.npmjs.com/package/@stylistic/eslint-plugin). The `@stylistic` JSX rules that
+> Prettier does not handle (e.g. `jsx-self-closing-comp`, `jsx-shorthand-boolean`) remain enabled.
 
 ```js
 import { prettier } from 'eslint-config-spartan/mixins';
@@ -506,13 +507,19 @@ import { promise } from 'eslint-config-spartan/mixins';
 
 ### React
 
-The `react` mixin creates an ESLint config for [eslint-plugin-react](https://www.npmjs.com/package/eslint-plugin-react)
-and [eslint-plugin-react-hooks](https://www.npmjs.com/package/eslint-plugin-react-hooks) to assist with
+The `react` mixin creates an ESLint config for
+[@eslint-react/eslint-plugin](https://www.npmjs.com/package/@eslint-react/eslint-plugin) and
+[eslint-plugin-react-hooks](https://www.npmjs.com/package/eslint-plugin-react-hooks) to assist with
 [React](https://react.dev) application development.
+
+> [!NOTE]
+>
+> `@eslint-react/eslint-plugin` re-implements the `eslint-plugin-react-hooks` rules. Those duplicates are disabled so
+> `eslint-plugin-react-hooks` (the official React plugin) remains the single source for the hooks rules.
 
 Rule Prefixes:
 
-- The `eslint-plugin-react` rules are prefixed with `react`
+- The `@eslint-react/eslint-plugin` rules are prefixed with `@eslint-react`
 - The `eslint-plugin-react-hooks` rules are prefixed with `react-hooks`
 
 ```js

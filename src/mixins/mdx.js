@@ -37,6 +37,9 @@ import { CONFIG_NAME_PREFIX } from '../constants.js';
  * @returns {Linter.Config[]}
  */
 export function mdx(options = {}) {
+  // Omit the eslint-plugin-react rule since that plugin is not registered by this config
+  const { 'react/react-in-jsx-scope': _reactInJsxScope, ...baseRules } = mdxPlugin.flat.rules ?? {};
+
   return [
     {
       ...mdxPlugin.flat,
@@ -44,7 +47,7 @@ export function mdx(options = {}) {
       processor: mdxPlugin.createRemarkProcessor({ lintCodeBlocks: true }),
       files: options.files ?? [files.mdMdx],
       rules: {
-        ...mdxPlugin.flat.rules,
+        ...baseRules,
         'unused-imports/no-unused-imports': 'off',
         'mdx/remark': 'error',
       },
