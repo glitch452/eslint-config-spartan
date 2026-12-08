@@ -4,12 +4,12 @@ import { configSchema } from '../__test__/utils/configSchema.js';
 import { difference, intersection } from '../__test__/utils/sets.js';
 import { files } from '../utils/index.js';
 import { CONFIG_NAME_PREFIX, prefixes } from '../constants.js';
-import { getDeprecatedRules, getEnabledRules, getWarnRules, listRules } from '../__test__/utils/rules.js';
+import { coreRules, getDeprecatedRules, getEnabledRules, getWarnRules, listRules } from '../__test__/utils/rules.js';
 
 describe(unicorn.name, () => {
   const config = unicorn();
 
-  const validRules = listRules(unicornPlugin.rules, prefixes.unicorn);
+  const validRules = [...coreRules.keys(), ...listRules(unicornPlugin.rules, prefixes.unicorn)];
   const deprecatedRules = getDeprecatedRules(unicornPlugin.rules, prefixes.unicorn);
 
   it('should create a valid eslint config', () => {
