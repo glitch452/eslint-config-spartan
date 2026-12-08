@@ -13,7 +13,7 @@ describe(vitest.name, () => {
   const config = vitest();
 
   const validRules = [
-    ...listRules(vitestPlugin.rules as any, prefixes.vitest),
+    ...listRules(vitestPlugin.rules, prefixes.vitest),
     ...listRules(securityPlugin.rules, prefixes.security),
     ...listRules(unicornPlugin.rules, prefixes.unicorn),
     ...listRules((typescriptEsLint.plugin as any).rules, prefixes.typescriptEsLint),

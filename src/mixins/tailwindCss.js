@@ -1,7 +1,7 @@
 import tailwindCssPlugin from 'eslint-plugin-tailwindcss';
 import { files, warnToError } from '../utils/index.js';
 import { CONFIG_NAME_PREFIX, prefixes } from '../constants.js';
-/** @import { Linter } from 'eslint' */
+/** @import { ESLint, Linter } from 'eslint' */
 
 /**
  * The `tailwindCss` mixin creates an ESLint config for [eslint-plugin-tailwindcss](https://www.npmjs.com/package/eslint-plugin-tailwindcss)
@@ -16,17 +16,15 @@ import { CONFIG_NAME_PREFIX, prefixes } from '../constants.js';
  * @returns {Linter.Config}
  */
 export function tailwindCss(options = {}) {
+  const recommended = /** @type {Linter.Config} */ (tailwindCssPlugin.configs.recommended);
   return {
-    ...tailwindCssPlugin.configs['flat/recommended'][0],
+    ...recommended,
     name: `${CONFIG_NAME_PREFIX}/${tailwindCss.name}`,
     files: options.files ?? [files.jsxTsx],
     settings: options.settings ?? {},
     plugins: {
-      [prefixes.tailwindCss]: tailwindCssPlugin,
+      [prefixes.tailwindCss]: /** @type {ESLint.Plugin} */ (/** @type {unknown} */ (tailwindCssPlugin)),
     },
-    rules: {
-      ...warnToError(tailwindCssPlugin.configs['flat/recommended'][1].rules),
-      'tailwindcss/migration-from-tailwind-2': 'off',
-    },
+    rules: warnToError(recommended.rules),
   };
 }

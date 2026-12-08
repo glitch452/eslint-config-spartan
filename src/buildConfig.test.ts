@@ -36,7 +36,7 @@ describe(buildConfig.name, () => {
   const validRules = [
     ...coreRules.keys(),
     ...listRules((typescriptEsLint.plugin as any).rules, prefixes.typescriptEsLint),
-    ...listRules(stylisticPlugin.rules as any, prefixes.stylistic),
+    ...listRules(stylisticPlugin.rules, prefixes.stylistic),
     ...listRules(importXPlugin.rules, prefixes.importX),
     ...listRules(securityPlugin.rules, prefixes.security),
     ...listRules(unusedImportsPlugin.rules, prefixes.unusedImports),

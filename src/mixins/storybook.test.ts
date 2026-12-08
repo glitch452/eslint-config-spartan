@@ -7,7 +7,6 @@ import { difference, intersection } from '../__test__/utils/sets.js';
 import { files } from '../utils/index.js';
 import { CONFIG_NAME_PREFIX, prefixes } from '../constants.js';
 import { getDeprecatedRules, getEnabledRules, getWarnRules, listRules } from '../__test__/utils/rules.js';
-import { Rule } from 'eslint';
 
 describe(storybook.name, () => {
   const configs = storybook();
@@ -21,12 +20,12 @@ describe(storybook.name, () => {
   }));
 
   const validRules = [
-    ...listRules(storybookPlugin.rules as unknown as Record<string, Rule.RuleModule>, prefixes.storybook),
+    ...listRules(storybookPlugin.rules, prefixes.storybook),
     ...listRules(reactHooksPlugin.rules, prefixes.reactHooks),
     ...listRules(importXPlugin.rules, prefixes.importX),
   ];
   const deprecatedRules = [
-    ...getDeprecatedRules(storybookPlugin.rules as unknown as Record<string, Rule.RuleModule>, prefixes.storybook),
+    ...getDeprecatedRules(storybookPlugin.rules, prefixes.storybook),
     ...getDeprecatedRules(reactHooksPlugin.rules, prefixes.reactHooks),
     ...getDeprecatedRules(importXPlugin.rules, prefixes.importX),
   ];

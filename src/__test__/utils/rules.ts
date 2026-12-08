@@ -30,17 +30,25 @@ export function getWarnRules(rules: Partial<Record<string, Linter.RuleEntry>> = 
 }
 
 /**
+ * A collection of rules keyed by rule name, as either a plain object or a Map
+ */
+type RuleCollection<T> = Readonly<Record<string, T>> | ReadonlyMap<string, T> | undefined;
+
+/**
+ * The minimal shape of a rule module needed to check deprecation.
+ * Structural so it accepts both ESLint's `Rule.RuleModule` and typescript-eslint's `RuleModule`.
+ */
+interface DeprecatableRule {
+  meta?: { deprecated?: unknown };
+}
+
+/**
  * Extract a list of all the rule names with the given prefix prepended to them
  * @param rules
  * @param prefix
  * @param shouldSort
  */
-export function listRules(
-  rules:
-    Record<string, Linter.RuleEntry | Rule.RuleModule> | Map<string, Linter.RuleEntry | Rule.RuleModule> | undefined,
-  prefix?: string,
-  shouldSort: boolean = false,
-): string[] {
+export function listRules(rules: RuleCollection<unknown>, prefix?: string, shouldSort: boolean = false): string[] {
   const keys = rules instanceof Map ? [...rules.keys()] : Object.keys(rules ?? {});
   const names = keys.map((x) => `${prefix ? `${prefix}/` : ''}${x}`);
   return shouldSort ? names.sort((a, b) => a.localeCompare(b)) : names;
@@ -51,12 +59,11 @@ export function listRules(
  * @param rules
  * @param prefix
  */
-export function getDeprecatedRules(
-  rules: Record<string, Rule.RuleModule> | Map<string, Rule.RuleModule> | undefined,
-  prefix: string = '',
-): string[] {
+export function getDeprecatedRules(rules: RuleCollection<DeprecatableRule>, prefix: string = ''): string[] {
   const entries = rules instanceof Map ? [...rules.entries()] : Object.entries(rules ?? {});
-  return entries.filter(([, rule]) => rule.meta?.deprecated).map(([name]) => `${prefix ? `${prefix}/` : ''}${name}`);
+  return entries
+    .filter(([, rule]) => Boolean(rule.meta?.deprecated))
+    .map(([name]) => `${prefix ? `${prefix}/` : ''}${name}`);
 }
 
 interface Docs extends NonNullable<Rule.RuleMetaData['docs']> {
