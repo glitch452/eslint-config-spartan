@@ -1,6 +1,6 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`jsDoc > 'Js' > should configure the expected rules 1`] = `
+exports[`jsDoc > Js > should configure the expected rules 1`] = `
 {
   "jsdoc/check-access": "error",
   "jsdoc/check-alignment": "error",
@@ -83,7 +83,7 @@ exports[`jsDoc > 'Js' > should configure the expected rules 1`] = `
 }
 `;
 
-exports[`jsDoc > 'JsTs' > should configure the expected rules 1`] = `
+exports[`jsDoc > JsTs > should configure the expected rules 1`] = `
 {
   "jsdoc/no-bad-blocks": "error",
   "jsdoc/no-blank-block-descriptions": "error",
@@ -97,7 +97,7 @@ exports[`jsDoc > 'JsTs' > should configure the expected rules 1`] = `
 }
 `;
 
-exports[`jsDoc > 'Ts' > should configure the expected rules 1`] = `
+exports[`jsDoc > Ts > should configure the expected rules 1`] = `
 {
   "jsdoc/check-access": "error",
   "jsdoc/check-alignment": "error",

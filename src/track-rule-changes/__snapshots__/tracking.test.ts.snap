@@ -1,6 +1,6 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'@angular-eslint/eslint-plugin'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "@angular-eslint/eslint-plugin" 1`] = `
 [
   "@angular-eslint/component-class-suffix",
   "@angular-eslint/component-max-inline-declarations",
@@ -57,7 +57,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'@angular-eslint/eslint-plugin-template'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "@angular-eslint/eslint-plugin-template" 1`] = `
 [
   "@angular-eslint/template/alt-text",
   "@angular-eslint/template/attributes-order",
@@ -106,7 +106,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'@eslint-react/eslint-plugin'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "@eslint-react/eslint-plugin" 1`] = `
 [
   "@eslint-react/dom-no-dangerously-set-innerhtml",
   "@eslint-react/dom-no-dangerously-set-innerhtml-with-children",
@@ -252,7 +252,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'@next/eslint-plugin-next'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "@next/eslint-plugin-next" 1`] = `
 [
   "@next/next/google-font-display",
   "@next/next/google-font-preconnect",
@@ -279,7 +279,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'@stylistic/eslint-plugin'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "@stylistic/eslint-plugin" 1`] = `
 [
   "@stylistic/array-bracket-newline",
   "@stylistic/array-bracket-spacing",
@@ -380,7 +380,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'@tanstack/eslint-plugin-query'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "@tanstack/eslint-plugin-query" 1`] = `
 [
   "@tanstack/query/exhaustive-deps",
   "@tanstack/query/infinite-query-property-order",
@@ -393,7 +393,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'@vitest/eslint-plugin'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "@vitest/eslint-plugin" 1`] = `
 [
   "vitest/consistent-each-for",
   "vitest/consistent-test-filename",
@@ -480,7 +480,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint" 1`] = `
 [
   "accessor-pairs",
   "array-bracket-newline",
@@ -777,7 +777,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-config-prettier'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-config-prettier" 1`] = `
 [
   "@babel/object-curly-spacing",
   "@babel/semi",
@@ -1141,13 +1141,13 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-chai-friendly'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-chai-friendly" 1`] = `
 [
   "chai-friendly/no-unused-expressions",
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-cypress'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-cypress" 1`] = `
 [
   "cypress/assertion-before-screenshot",
   "cypress/no-and",
@@ -1165,7 +1165,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-i18n-json'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-i18n-json" 1`] = `
 [
   "i18n-json/identical-keys",
   "i18n-json/identical-placeholders",
@@ -1175,13 +1175,13 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-i18next'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-i18next" 1`] = `
 [
   "i18next/no-literal-string",
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-import-x'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-import-x" 1`] = `
 [
   "import-x/avoid-barrel-files",
   "import-x/avoid-importing-barrel-files",
@@ -1238,7 +1238,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-jsdoc'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-jsdoc" 1`] = `
 [
   "jsdoc/check-access",
   "jsdoc/check-alignment",
@@ -1321,7 +1321,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-jsx-a11y'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-jsx-a11y" 1`] = `
 [
   "jsx-a11y/accessible-emoji",
   "jsx-a11y/alt-text",
@@ -1365,7 +1365,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-mdx'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-mdx" 1`] = `
 [
   "mdx/blockquote-indentation",
   "mdx/checkbox-character-style",
@@ -1420,7 +1420,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-mocha'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-mocha" 1`] = `
 [
   "mocha/consistent-interface",
   "mocha/consistent-spacing-between-blocks",
@@ -1449,7 +1449,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-playwright'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-playwright" 1`] = `
 [
   "playwright/consistent-spacing-between-blocks",
   "playwright/expect-expect",
@@ -1521,7 +1521,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-promise'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-promise" 1`] = `
 [
   "promise/always-return",
   "promise/avoid-new",
@@ -1543,7 +1543,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-react-hooks'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-react-hooks" 1`] = `
 [
   "react-hooks/capitalized-calls",
   "react-hooks/component-hook-factories",
@@ -1577,7 +1577,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-regexp'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-regexp" 1`] = `
 [
   "regexp/confusing-quantifier",
   "regexp/control-character-escape",
@@ -1664,7 +1664,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-security'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-security" 1`] = `
 [
   "security/detect-bidi-characters",
   "security/detect-buffer-noassert",
@@ -1684,7 +1684,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-storybook'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-storybook" 1`] = `
 [
   "storybook/await-interactions",
   "storybook/context-in-play-function",
@@ -1705,7 +1705,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-tailwindcss'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-tailwindcss" 1`] = `
 [
   "tailwindcss/classnames-order",
   "tailwindcss/enforces-negative-arbitrary-values",
@@ -1718,7 +1718,7 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-testing-library'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-testing-library" 1`] = `
 [
   "testing-library/await-async-events",
   "testing-library/await-async-queries",
@@ -1752,14 +1752,14 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-typescript-enum'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-typescript-enum" 1`] = `
 [
   "typescript-enum/no-const-enum",
   "typescript-enum/no-enum",
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-unicorn'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-unicorn" 1`] = `
 [
   "unicorn/better-dom-traversing",
   "unicorn/better-regex",
@@ -2163,14 +2163,14 @@ exports[`Track changes in available plugin rules > should snapshot the list of r
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'eslint-plugin-unused-imports'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "eslint-plugin-unused-imports" 1`] = `
 [
   "unused-imports/no-unused-imports",
   "unused-imports/no-unused-vars",
 ]
 `;
 
-exports[`Track changes in available plugin rules > should snapshot the list of rules for "'typescript-eslint'" 1`] = `
+exports[`Track changes in available plugin rules > should snapshot the list of rules for "typescript-eslint" 1`] = `
 [
   "@typescript-eslint/adjacent-overload-signatures",
   "@typescript-eslint/array-type",
