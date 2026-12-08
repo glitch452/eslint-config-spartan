@@ -25,6 +25,7 @@ export function cypress(options = {}) {
     rules: {
       ...cypressPlugin.configs.recommended.rules,
       'cypress/no-debug': 'error',
+      'cypress/no-unnecessary-assertions': 'error',
       ...testEnvironmentAdjustments,
     },
   };
