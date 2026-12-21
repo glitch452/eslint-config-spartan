@@ -22,6 +22,7 @@ const plugins = /** @type {any} */ ({ [prefixes.storybook]: storybookPlugin });
  */
 export function storybook(options = {}) {
   return storybookPlugin.configs['flat/recommended'].map((config, i) => {
+    // eslint-disable-next-line @typescript-eslint/switch-exhaustiveness-check
     switch (config.name) {
       case 'storybook:recommended:stories-rules':
         return {
@@ -43,9 +44,6 @@ export function storybook(options = {}) {
           files: options.mainFiles ?? [files.storybookMain],
           name: `${CONFIG_NAME_PREFIX}/${storybook.name}/${i}-${config.name}`,
         };
-      case undefined: {
-        throw new Error('Not implemented yet: undefined case');
-      }
       default:
         // Known other cases: 'storybook:recommended:setup'
         return {
