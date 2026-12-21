@@ -43,6 +43,9 @@ export function storybook(options = {}) {
           files: options.mainFiles ?? [files.storybookMain],
           name: `${CONFIG_NAME_PREFIX}/${storybook.name}/${i}-${config.name}`,
         };
+      case undefined: {
+        throw new Error('Not implemented yet: undefined case');
+      }
       default:
         // Known other cases: 'storybook:recommended:setup'
         return {
